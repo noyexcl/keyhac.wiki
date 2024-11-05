@@ -1,7 +1,2 @@
-Sidebar Test
-
-# Some Heading
-
-- [ ] Check box
-
-[[Home]]
+1. [[Home]]
+2. [[プロジェクトの構造]]
